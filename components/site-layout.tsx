@@ -8,8 +8,8 @@ type SiteLayoutProps = {
 export function SiteLayout({ children }: SiteLayoutProps) {
   return (
     <div className="site-shell">
-      <main className="site-main">{children}</main>
       <NavigationPanel />
+      <main className="site-main">{children}</main>
     </div>
   );
 }

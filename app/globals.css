@@ -2,12 +2,12 @@
 
 :root {
   color-scheme: light;
-  --brand-ink: #17232d;
-  --surface-primary: #f6f3ec;
-  --brand-sage: #a5b3a0;
-  --text-secondary: #586571;
-  --surface-white: #fffefa;
-  --border-subtle: #dedcd4;
+  --brand-ink: #171923;
+  --surface-primary: #f7f8fa;
+  --brand-sage: #4263eb;
+  --text-secondary: #596273;
+  --surface-white: #ffffff;
+  --border-subtle: #e2e5eb;
   --font-body: Arial, Helvetica, sans-serif;
   --font-display: var(--font-syne-display, sans-serif);
 }
@@ -42,13 +42,13 @@ a {
 }
 
 a:focus-visible {
-  outline: 2px solid var(--brand-ink);
+  outline: 2px solid var(--brand-sage);
   outline-offset: 4px;
 }
 
 .site-shell {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 19rem;
+  grid-template-columns: 19rem minmax(0, 1fr);
   min-height: 100vh;
 }
 
@@ -63,7 +63,7 @@ a:focus-visible {
   display: flex;
   min-height: 100vh;
   flex-direction: column;
-  border-left: 1px solid var(--border-subtle);
+  border-right: 1px solid var(--border-subtle);
   padding: 2.5rem 2rem 2rem;
   background: var(--surface-primary);
 }
@@ -77,7 +77,7 @@ a:focus-visible {
 }
 
 .wordmark-period {
-  color: var(--brand-ink);
+  color: var(--brand-sage);
 }
 
 .navigation-label,
@@ -117,7 +117,7 @@ a:focus-visible {
 
 .navigation-link:hover,
 .navigation-link.is-active {
-  color: var(--brand-ink);
+  color: var(--brand-sage);
 }
 
 .navigation-link.is-active {
@@ -132,7 +132,7 @@ a:focus-visible {
 }
 
 .navigation-arrow {
-  color: var(--brand-ink);
+  color: var(--brand-sage);
   opacity: 0;
   transform: translate(-0.2rem, 0.2rem);
   transition: opacity 160ms ease, transform 160ms ease;
@@ -290,12 +290,12 @@ a:focus-visible {
 }
 
 .button--primary {
-  background: var(--brand-ink);
+  background: var(--brand-sage);
   color: var(--surface-white);
 }
 
 .button--primary:hover {
-  background: #2c3b47;
+  background: #304fce;
 }
 
 .text-link {
